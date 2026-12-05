@@ -1,0 +1,13 @@
+{
+  "name": "kv-footwear",
+  "private": true,
+  "version": "1.0.0",
+  "description": "KV Footwear – MERN e-commerce (React + Vite client, Express + MongoDB server)",
+  "scripts": {
+    "build": "npm install --include=dev --prefix client && npm run build --prefix client && npm install --prefix server",
+    "start": "npm start --prefix server",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client"
+  },
+  "engines": { "node": ">=18" }
+}
